@@ -1,7 +1,6 @@
 # evalgate
 
-Verifiable evaluation configuration: a prototype for the M3 take-home on UK AISI's
-incident INC-2026-07-28-01.
+Verifiable evaluation configuration: a prototype 
 
 In that incident, every safeguard that failed — open internet egress, disabled
 classifiers, no synchronous monitor, a mis-assigned prompt — was configured, checked
