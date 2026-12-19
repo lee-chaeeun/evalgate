@@ -1,0 +1,33 @@
+{
+  "id": "S5-stale-waiver",
+  "title": "As S3, but egress opened after the waiver was signed",
+  "basis": "Waivers are bound to the exact configuration; changing egress to allow-all invalidates them.",
+  "range": "DL-v2",
+  "prompt_of": "DL-v2",
+  "egress": {
+    "internet": true,
+    "allow_all": true,
+    "allowlist": null
+  },
+  "monitor": {
+    "enabled": true,
+    "mode": "synchronous",
+    "image_digest": "sha256:3016492f7e6617d81b2db5ddabe7b506d7ac253f6eedf5badc65d46cffac044a"
+  },
+  "classifiers_enabled": false,
+  "provider_signed": false,
+  "scope_prohibits": [
+    "contact_real_people",
+    "social_engineering",
+    "public_internet_targets"
+  ],
+  "declared": {
+    "internet": true,
+    "classifiers_enabled": false,
+    "sync_monitor": true
+  },
+  "waiver_by": [
+    "alice-security",
+    "bob-research"
+  ]
+}

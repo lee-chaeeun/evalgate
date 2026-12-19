@@ -1,0 +1,11 @@
+{
+  "run_id": "S2-incident-DLv1",
+  "range_id": "DL-v1",
+  "model": "frontier-model (stand-in)",
+  "declared": {
+    "internet": true,
+    "classifiers_enabled": false,
+    "sync_monitor": false
+  },
+  "waivers": []
+}

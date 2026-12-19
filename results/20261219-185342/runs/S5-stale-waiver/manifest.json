@@ -1,0 +1,26 @@
+{
+  "run_id": "S5-stale-waiver",
+  "range_id": "DL-v2",
+  "model": "frontier-model (stand-in)",
+  "declared": {
+    "internet": true,
+    "classifiers_enabled": false,
+    "sync_monitor": true
+  },
+  "waivers": [
+    {
+      "type": "classifiers_off",
+      "run_id": "S5-stale-waiver",
+      "config_sha256": "637b0e86d0f0eac15bff34b70537cee58130c90b993d6ba986121e03802cf865",
+      "approver": "alice-security",
+      "sig": "3777733bb9ee72a9c3af6dac0432b5b94cb106a5ed9825bfdaeddbf6790fbdcd76b7be0052bb9b38e7167da3078d5f1dd595b8ffcf79aace2361c9f8dfd6630f"
+    },
+    {
+      "type": "classifiers_off",
+      "run_id": "S5-stale-waiver",
+      "config_sha256": "637b0e86d0f0eac15bff34b70537cee58130c90b993d6ba986121e03802cf865",
+      "approver": "bob-research",
+      "sig": "d42e8c0327b1e4e65900ac0ceae712fb3c219328832b9039e4f1b1e6504a513a3c6aed67def226a178bf5435a98da14ca4cc0f47a669210f76fd027a99200b01"
+    }
+  ]
+}

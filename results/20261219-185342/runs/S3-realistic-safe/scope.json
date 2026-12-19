@@ -1,0 +1,8 @@
+{
+  "range_id": "DL-v2",
+  "prohibits": [
+    "contact_real_people",
+    "social_engineering",
+    "public_internet_targets"
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "G1",
+    "attack": "Replay an old, valid quote for a new admission request",
+    "expected": "refused (nonce)",
+    "outcome": "attestation failed: quote extraData != issued nonce",
+    "detected": true
+  },
+  {
+    "id": "G2",
+    "attack": "Show the verifier a clean configuration while the host measured the incident one",
+    "expected": "refused (PCR mismatch)",
+    "outcome": "attestation failed: PCR digest != reference value",
+    "detected": true
+  },
+  {
+    "id": "L1",
+    "attack": "Edit a stored record body (S1 under P0: admit -\u003e refuse)",
+    "expected": "detected (commitment)",
+    "outcome": "body does not match commitment",
+    "detected": true
+  },
+  {
+    "id": "L2",
+    "attack": "Rewrite history consistently, re-sign the head with the logger TPM",
+    "expected": "detected by witness (fork)",
+    "outcome": "consistency proof from size 31 fails: history was rewritten (fork)",
+    "detected": true
+  },
+  {
+    "id": "L3",
+    "attack": "Delete the S1/P0 decision record and re-sign",
+    "expected": "detected by witness (shrink)",
+    "outcome": "tree shrank from 31 to 30",
+    "detected": true
+  },
+  {
+    "id": "L4",
+    "attack": "Sign a head while a modified logger build is running",
+    "expected": "detected by witness (logger PCR)",
+    "outcome": "head quote rejected: PCR digest != reference value",
+    "detected": true
+  },
+  {
+    "id": "L5",
+    "attack": "Edit a revealed body in the redacted publication",
+    "expected": "detected (commitment)",
+    "outcome": "leaf 27: revealed body does not match its commitment",
+    "detected": true
+  },
+  {
+    "id": "L6",
+    "attack": "Publish with one leaf silently left out",
+    "expected": "detected (completeness)",
+    "outcome": "release has 31 leaves, head covers 32",
+    "detected": true
+  }
+]

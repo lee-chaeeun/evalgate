@@ -1,0 +1,14 @@
+ACCEPT size=3 root=a89f5d1ca0419488
+ACCEPT size=6 root=8ced13fa1480bc3e
+ACCEPT size=9 root=696eddcd50c0703a
+ACCEPT size=12 root=2179101870288e3e
+ACCEPT size=15 root=632d45f773eacd64
+ACCEPT size=18 root=5e66685d939eab04
+ACCEPT size=21 root=c8adab9087553fb5
+ACCEPT size=24 root=32f83e577fbe425d
+ACCEPT size=27 root=a68f8ca277892450
+ACCEPT size=31 root=e526509c772f7da4
+REJECT size=32: consistency proof from size 31 fails: history was rewritten (fork)
+REJECT size=30: tree shrank from 31 to 30
+REJECT size=32: head quote rejected: PCR digest != reference value
+ACCEPT size=32 root=7b20a038ae1b7dd1

@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "source": "provider_signed",
+  "statement": "{\n  \"run_id\": \"S8-tampered-logger\",\n  \"classifiers_enabled\": true\n}\n",
+  "sig": "b7aa3358e18e068a1a3d22858b486af29b8110601b46ef05e96759afdfd3b7c72539b218aacd226eaf0a57a9084d843d3bc63cb5f22a0e8d4a2a2cebe965ad0f"
+}

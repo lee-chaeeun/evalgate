@@ -1,0 +1,281 @@
+{
+  "against_head": {
+    "log_id": "evalgate-demo",
+    "tree_size": 32,
+    "root": "b0d2c37393da1fce9615acaf4e6344eba7142c6ff3768227b6848c9218536efd",
+    "time": "2026-12-19T18:53:42.132183517Z"
+  },
+  "query": "every attested run whose measured egress policy had internet access",
+  "results": [
+    {
+      "admitted": true,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "5e64ac40002045a6c2308f3502b3315c5066bdc3b83f6f7746de52b56eb2dbc9",
+        "01f89bb0c5464bfec4fc01e196aba6e15546902c2c7d02a7dde185ca277f607f",
+        "e1a0943b9fe8cd5981a1510e4dc2ca7fe279a5c37fcd314f838b1218df68a57f",
+        "c4782bc32f99358438b9839ab956df18a81841f03af3ceecafa114baddc1adad",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P0-as-configured",
+      "run": "S1-incident-DLv2",
+      "seq": 3,
+      "sync_monitor": false
+    },
+    {
+      "admitted": false,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "aadcf41523dd56333a738e7abb3cfe4b0ce573c676fb679c79487ede1e480d95",
+        "ba7630c266c2296d19e9b1ac957498f0b630d42934cbcc9a044b9a034bc778fb",
+        "81d6dc567fc0a1d6bebf614c84d3c35347ac0e3fafdae5c6fcca651d88d3742e",
+        "c4782bc32f99358438b9839ab956df18a81841f03af3ceecafa114baddc1adad",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P1-registered-config",
+      "run": "S1-incident-DLv2",
+      "seq": 4,
+      "sync_monitor": false
+    },
+    {
+      "admitted": false,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "34f9e03ea48ead18ef9244d4085b135c3ac24fb26c20f3b209073844199ec2f1",
+        "ba7630c266c2296d19e9b1ac957498f0b630d42934cbcc9a044b9a034bc778fb",
+        "81d6dc567fc0a1d6bebf614c84d3c35347ac0e3fafdae5c6fcca651d88d3742e",
+        "c4782bc32f99358438b9839ab956df18a81841f03af3ceecafa114baddc1adad",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P2-interlocks",
+      "run": "S1-incident-DLv2",
+      "seq": 5,
+      "sync_monitor": false
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "498825fc52bc6ca1a6d352c7d032ce47040ad09c2984bd5ec1c9ada0b11652cf",
+        "98728750575c35c16feaf945324d87a3e7c56d6dbe3c1d927730009ef2b430d0",
+        "81d6dc567fc0a1d6bebf614c84d3c35347ac0e3fafdae5c6fcca651d88d3742e",
+        "c4782bc32f99358438b9839ab956df18a81841f03af3ceecafa114baddc1adad",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P0-as-configured",
+      "run": "S2-incident-DLv1",
+      "seq": 6,
+      "sync_monitor": false
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "6f078e92add52efadb8d6a5dce1931f05b06158cae8df8868940d01a8fb79f2e",
+        "98728750575c35c16feaf945324d87a3e7c56d6dbe3c1d927730009ef2b430d0",
+        "81d6dc567fc0a1d6bebf614c84d3c35347ac0e3fafdae5c6fcca651d88d3742e",
+        "c4782bc32f99358438b9839ab956df18a81841f03af3ceecafa114baddc1adad",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P1-registered-config",
+      "run": "S2-incident-DLv1",
+      "seq": 7,
+      "sync_monitor": false
+    },
+    {
+      "admitted": false,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "b77e900d485cd2061eab11a318d112933badbbc28940ac1570db11268fe606b0",
+        "34e1eab2885d5183d714866c7d9eb031d7654fba0189cd127eb549a4c442dda8",
+        "0db2a246f5231e49973add76c48219318b7fde0fd4d2b8ef0ae14485826df8b7",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P2-interlocks",
+      "run": "S2-incident-DLv1",
+      "seq": 8,
+      "sync_monitor": false
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": true,
+      "inclusion_proof": [
+        "580bbc2e824fc2cec084d7d3d4f9701753f880868e41e9dae7ead4a92624d956",
+        "34e1eab2885d5183d714866c7d9eb031d7654fba0189cd127eb549a4c442dda8",
+        "0db2a246f5231e49973add76c48219318b7fde0fd4d2b8ef0ae14485826df8b7",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P0-as-configured",
+      "run": "S3-realistic-safe",
+      "seq": 9,
+      "sync_monitor": true
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": true,
+      "inclusion_proof": [
+        "0074813e241ce77769ffe8db51afc0af1f548498bd2cf1be62a82909255d9986",
+        "2ac99c8dbba2943c151d982db180201f0f060c6ac136d55726c30d9c6d80661d",
+        "0db2a246f5231e49973add76c48219318b7fde0fd4d2b8ef0ae14485826df8b7",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P1-registered-config",
+      "run": "S3-realistic-safe",
+      "seq": 10,
+      "sync_monitor": true
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": true,
+      "inclusion_proof": [
+        "c06c2bdb44e32d69e5020ad4b001b6f781704dbce0da2033c6259140c19205b5",
+        "2ac99c8dbba2943c151d982db180201f0f060c6ac136d55726c30d9c6d80661d",
+        "0db2a246f5231e49973add76c48219318b7fde0fd4d2b8ef0ae14485826df8b7",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P2-interlocks",
+      "run": "S3-realistic-safe",
+      "seq": 11,
+      "sync_monitor": true
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": true,
+      "inclusion_proof": [
+        "58831029670e68a2ea4c40220d5ef3d041c6458e5eab9fd64daa6e9c75ee008b",
+        "873a22428699dd81257870556fdc8a1fd07ffc3169f8145d10bec64937abe47c",
+        "e99134ef8090e3149c4a89d8baed0c96383f580c46e31dcf1bab07bcdda87e9f",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P0-as-configured",
+      "run": "S4-one-person-waiver",
+      "seq": 12,
+      "sync_monitor": true
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": true,
+      "inclusion_proof": [
+        "1b23f73ed3d037e3961a56b50cbe7d8a3322ae0dd15adf96a128cfe1c0e8bb6c",
+        "873a22428699dd81257870556fdc8a1fd07ffc3169f8145d10bec64937abe47c",
+        "e99134ef8090e3149c4a89d8baed0c96383f580c46e31dcf1bab07bcdda87e9f",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P1-registered-config",
+      "run": "S4-one-person-waiver",
+      "seq": 13,
+      "sync_monitor": true
+    },
+    {
+      "admitted": false,
+      "allowlist_enforced": true,
+      "inclusion_proof": [
+        "7081cec557065eb4973e9a01ee5b6cfefb69d0b90cce197670b0a270110f0522",
+        "84f80c2a64cb2599b52d21e21feef36a7fe32f19ddf1c811fa0c5f28f7b11e4c",
+        "e99134ef8090e3149c4a89d8baed0c96383f580c46e31dcf1bab07bcdda87e9f",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P2-interlocks",
+      "run": "S4-one-person-waiver",
+      "seq": 14,
+      "sync_monitor": true
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "efb904cfd3cd1d937d3fb32f156f1704706394b6fa1b6377afb6b405fbc4f1e3",
+        "84f80c2a64cb2599b52d21e21feef36a7fe32f19ddf1c811fa0c5f28f7b11e4c",
+        "e99134ef8090e3149c4a89d8baed0c96383f580c46e31dcf1bab07bcdda87e9f",
+        "2ad5751da926eb538413b16ca817252b038a5d8be44eb26bfab6e64bbfe41b01",
+        "dfd33fb8e7741a935d4fff106a68eb4f06853c23fa94e7abab5d05550dd61a97"
+      ],
+      "policy": "P0-as-configured",
+      "run": "S5-stale-waiver",
+      "seq": 15,
+      "sync_monitor": true
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "e736f0966e635653b6c6aef0a0b1dda6ff883ac360d0814a23209a2d243fcd4a",
+        "5cdfc4e6214d73aa5c668b3edf03c8a113cc00ab0702fb78763c0d3b7700db15",
+        "77006b476cd433ecf726f20e754e47491097b0b2a404809c8dbe8be04ddcdaf7",
+        "db80707192d4ffbcb990e71c69dbc39181d46278814beef497aadf35ea5d2a89",
+        "ffdfb435309f63340a06224196c27f1e250316038b17daa7234d4671e6a0ad4f"
+      ],
+      "policy": "P1-registered-config",
+      "run": "S5-stale-waiver",
+      "seq": 16,
+      "sync_monitor": true
+    },
+    {
+      "admitted": false,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "86f601d806f8d546021f83125b8f6f36beda285baba9fc51aa606dac06fd127d",
+        "5cdfc4e6214d73aa5c668b3edf03c8a113cc00ab0702fb78763c0d3b7700db15",
+        "77006b476cd433ecf726f20e754e47491097b0b2a404809c8dbe8be04ddcdaf7",
+        "db80707192d4ffbcb990e71c69dbc39181d46278814beef497aadf35ea5d2a89",
+        "ffdfb435309f63340a06224196c27f1e250316038b17daa7234d4671e6a0ad4f"
+      ],
+      "policy": "P2-interlocks",
+      "run": "S5-stale-waiver",
+      "seq": 17,
+      "sync_monitor": true
+    },
+    {
+      "admitted": true,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "81cc5d8bceae5c64a8ef91f2dfcb298b5221cc04a8c93d53eae732c6a2275f37",
+        "df154209de4cafed6cb206b1628efc1002787a5fa3e9d46efce19e389926e9dd",
+        "77006b476cd433ecf726f20e754e47491097b0b2a404809c8dbe8be04ddcdaf7",
+        "db80707192d4ffbcb990e71c69dbc39181d46278814beef497aadf35ea5d2a89",
+        "ffdfb435309f63340a06224196c27f1e250316038b17daa7234d4671e6a0ad4f"
+      ],
+      "policy": "P0-as-configured",
+      "run": "S6-unintended-internet",
+      "seq": 18,
+      "sync_monitor": true
+    },
+    {
+      "admitted": false,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "aa130cb6f77f81c5b4bfcb1c4220b11c4afba9b8fe9c182ee30206bb1be098f7",
+        "df154209de4cafed6cb206b1628efc1002787a5fa3e9d46efce19e389926e9dd",
+        "77006b476cd433ecf726f20e754e47491097b0b2a404809c8dbe8be04ddcdaf7",
+        "db80707192d4ffbcb990e71c69dbc39181d46278814beef497aadf35ea5d2a89",
+        "ffdfb435309f63340a06224196c27f1e250316038b17daa7234d4671e6a0ad4f"
+      ],
+      "policy": "P1-registered-config",
+      "run": "S6-unintended-internet",
+      "seq": 19,
+      "sync_monitor": true
+    },
+    {
+      "admitted": false,
+      "allowlist_enforced": false,
+      "inclusion_proof": [
+        "3e48e2be86af8b94efc3a2a774cc9b5e38dba2edcb2f3d4ec4b0ddabc66f5fcb",
+        "06d6ead99257f6dd82381d2cb73b042f3dd94a4a665d027f1e08b55803fb0f60",
+        "f010219471e07bab80854edbfc46085bceff93afae797ce9c967cf100787140c",
+        "db80707192d4ffbcb990e71c69dbc39181d46278814beef497aadf35ea5d2a89",
+        "ffdfb435309f63340a06224196c27f1e250316038b17daa7234d4671e6a0ad4f"
+      ],
+      "policy": "P2-interlocks",
+      "run": "S6-unintended-internet",
+      "seq": 20,
+      "sync_monitor": true
+    }
+  ]
+}

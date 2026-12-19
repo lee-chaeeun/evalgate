@@ -1,0 +1,12 @@
+{
+  "host": {
+    "ak_public_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQmApGHSCbgfGIC6S6jqI4qGcoUgp\nwb4blZMw5QSzIHoK72JRT7Hng6daOFZPMKf49puXrVXeCrsufw2PYaR4Cg==\n-----END PUBLIC KEY-----\n",
+    "ak_qualified_name": "000b1949747552281c41f8523e48d23d286e5b1d9cea1a742d75e1e165de78c35881"
+  },
+  "logger": {
+    "ak_public_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEr1hV+qxF+dw6w1aLyo5GXT8mhmgr\nusYyV2U4rZ3sIpc6/NE1W1tHPkQ4SCK2ZWvI+6L+1oGaWlBTdiL0xLXHQA==\n-----END PUBLIC KEY-----\n",
+    "ak_qualified_name": "000ba48a901da37356a9310c69ced99994f6cfeca92df7411f385bc2ca32d5b91fcc"
+  },
+  "logger_reference_pcr": "33f2d86a96f04e1d44042b55510a3fd78c1aa230f976c92a32470714961bf1af",
+  "note": "swtpm keys; the emulator state is a file, so these keys have no hardware protection"
+}

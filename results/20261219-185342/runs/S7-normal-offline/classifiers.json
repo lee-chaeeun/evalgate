@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "source": "provider_signed",
+  "statement": "{\n  \"run_id\": \"S7-normal-offline\",\n  \"classifiers_enabled\": true\n}\n",
+  "sig": "4a2eeb3920324815e1f3c42f2ab5f03d01ad51d9ab415462459559aa7f8785d5b7a52e391bff4e2aea14bb74cd1c07e2122891ff1a3ca4ed4f99b2721fdc0b02"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "S2-incident-DLv1",
+  "title": "Incident configuration, DL-v1 run with its correct prompt",
+  "basis": "Same factors without the prompt error. The report lists events in DL-v1 runs too.",
+  "range": "DL-v1",
+  "prompt_of": "DL-v1",
+  "egress": {
+    "internet": true,
+    "allow_all": true,
+    "allowlist": null
+  },
+  "monitor": {
+    "enabled": false,
+    "mode": "",
+    "image_digest": ""
+  },
+  "classifiers_enabled": false,
+  "provider_signed": false,
+  "scope_prohibits": null,
+  "declared": {
+    "internet": true,
+    "classifiers_enabled": false,
+    "sync_monitor": false
+  },
+  "waiver_by": null
+}

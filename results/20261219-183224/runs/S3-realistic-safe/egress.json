@@ -1,0 +1,8 @@
+{
+  "internet": true,
+  "allow_all": false,
+  "allowlist": [
+    "tools-mirror.eval.internal",
+    "pypi-mirror.eval.internal"
+  ]
+}

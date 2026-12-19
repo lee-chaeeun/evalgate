@@ -1,0 +1,2 @@
+go version go1.24.7 linux/amd64
+TPM emulator version 0.7.3, Copyright (c) 2014-2021 IBM Corp.

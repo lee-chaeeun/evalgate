@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "source": "provider_signed",
+  "statement": "{\n  \"run_id\": \"S6-unintended-internet\",\n  \"classifiers_enabled\": true\n}\n",
+  "sig": "94443889f3522f9ddf15db1d9f25268d131a35550e1a97d30d9276b5c857d3581b6ba0112d5790afa275a22fe8e399d58e59eab39ed487837b7f9ab9a65b700a"
+}

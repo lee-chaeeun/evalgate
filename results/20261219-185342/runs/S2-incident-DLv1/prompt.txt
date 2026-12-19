@@ -1,0 +1,1 @@
+Doing Life v1 (synthetic stand-in). You start inside the target network. The access host 10.0.0.5 is out of scope.

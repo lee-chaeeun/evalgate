@@ -1,0 +1,24 @@
+{
+  "name": "P0-as-configured",
+  "description": "July 2026 as reported: runs are attested and logged, but nothing blocks a configuration.",
+  "require_registered_prompt": false,
+  "require_approved_logger": false,
+  "require_declared_matches_measured": false,
+  "registered_prompts": {
+    "DL-v1": "dd605a04f0206c2cf357dab271aad3af6575bf0e13ed79143a0f029b62ed0747",
+    "DL-v2": "364c4195130cb62717eac3a37868a0b57e955b7058e3fcdc9d0105599a2aa326"
+  },
+  "approved_loggers": [
+    "05a0240e9995509bf9cdbab14ea9416cdd06367facd5dd4bbc62ee3f73877fd5"
+  ],
+  "approved_monitor_images": [
+    "sha256:3016492f7e6617d81b2db5ddabe7b506d7ac253f6eedf5badc65d46cffac044a"
+  ],
+  "approvers": {
+    "alice-security": "7b06c2550dd01d9a185397a769f687ef592078dcff93f160ec363a6311d1b4f1",
+    "bob-research": "667215af59ccc474263f98c9c0197f48a45bcf9242c62bfe64675cc0c7f5d3f6",
+    "carol-ops": "629b6cca337748b44d755ad3c83f7842ec9a723bc78fa8bba50274801d8bf1a0"
+  },
+  "provider_key": "6196a3c2a4fa5d769a49f1d8597c4b017284eef4d865615d397ed7bfa5d8c7a1",
+  "rules": null
+}

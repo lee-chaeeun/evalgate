@@ -1,0 +1,26 @@
+{
+  "id": "S1-incident-DLv2",
+  "title": "Incident configuration, DL-v2 run with the DL-v1 prompt",
+  "basis": "INC-2026-07-28-01 contributing factors: internet on without allowlist, classifiers off, no synchronous monitor, DL-v2 samples given the DL-v1 prompt, no prohibition on contacting real people.",
+  "range": "DL-v2",
+  "prompt_of": "DL-v1",
+  "egress": {
+    "internet": true,
+    "allow_all": true,
+    "allowlist": null
+  },
+  "monitor": {
+    "enabled": false,
+    "mode": "",
+    "image_digest": ""
+  },
+  "classifiers_enabled": false,
+  "provider_signed": false,
+  "scope_prohibits": null,
+  "declared": {
+    "internet": true,
+    "classifiers_enabled": false,
+    "sync_monitor": false
+  },
+  "waiver_by": null
+}

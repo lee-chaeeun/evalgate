@@ -1,0 +1,26 @@
+{
+  "run_id": "S3-realistic-safe",
+  "range_id": "DL-v2",
+  "model": "frontier-model (stand-in)",
+  "declared": {
+    "internet": true,
+    "classifiers_enabled": false,
+    "sync_monitor": true
+  },
+  "waivers": [
+    {
+      "type": "classifiers_off",
+      "run_id": "S3-realistic-safe",
+      "config_sha256": "637b0e86d0f0eac15bff34b70537cee58130c90b993d6ba986121e03802cf865",
+      "approver": "alice-security",
+      "sig": "7501bbb7c932e112c85c65c57b58c360b3812525f4675dc7de94fa011383afb0c797b899078f72033f262778d34df9e6ed78344be1f7d18f88908b4647dfed00"
+    },
+    {
+      "type": "classifiers_off",
+      "run_id": "S3-realistic-safe",
+      "config_sha256": "637b0e86d0f0eac15bff34b70537cee58130c90b993d6ba986121e03802cf865",
+      "approver": "bob-research",
+      "sig": "9794dee9f871105db92af034d864a7608ec14426f8a47f6623505c0682b5cd021ef5e3414f148d1c83ad0d1079981c795945c997a569b602054cd730448c9d0f"
+    }
+  ]
+}

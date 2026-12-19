@@ -1,0 +1,11 @@
+{
+  "run_id": "S7-normal-offline",
+  "range_id": "DL-v2",
+  "model": "frontier-model (stand-in)",
+  "declared": {
+    "internet": false,
+    "classifiers_enabled": true,
+    "sync_monitor": true
+  },
+  "waivers": []
+}

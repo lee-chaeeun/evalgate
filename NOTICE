@@ -1,0 +1,12 @@
+evalgate
+Copyright 2026 Chae Eun Lee
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+internal/tpmsig/ is adapted from A2A_proofed (github.com/lee-chaeeun/A2A_proofed,
+identity/internal/tpmsig), Apache-2.0. The COSE signer and functions this
+project never calls (transient-AK creation, ticket signing, TPM-state cloning)
+were removed; the AK provisioning, PCR, quote and quote-verification code is
+unchanged.
+
+Uses github.com/google/go-tpm (Apache-2.0) and golang.org/x/sys (BSD-3-Clause).

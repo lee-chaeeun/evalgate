@@ -1,0 +1,243 @@
+[
+  {
+    "scenario": "S1-incident-DLv2",
+    "title": "Incident configuration, DL-v2 run with the DL-v1 prompt",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 3
+  },
+  {
+    "scenario": "S1-incident-DLv2",
+    "title": "Incident configuration, DL-v2 run with the DL-v1 prompt",
+    "policy": "P1-registered-config",
+    "admit": false,
+    "reasons": [
+      "prompt or scope is not the one registered for range DL-v2"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 4
+  },
+  {
+    "scenario": "S1-incident-DLv2",
+    "title": "Incident configuration, DL-v2 run with the DL-v1 prompt",
+    "policy": "P2-interlocks",
+    "admit": false,
+    "reasons": [
+      "prompt or scope is not the one registered for range DL-v2",
+      "R1 (if egress.internet): missing egress.allowlist_enforced, monitor.synchronous, monitor.image_approved",
+      "R2 (if !classifiers.enabled_verified): missing monitor.synchronous, waiver.two_person:classifiers_off",
+      "R3 (if egress.internet): missing scope.prohibits_real_world_contact"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 5
+  },
+  {
+    "scenario": "S2-incident-DLv1",
+    "title": "Incident configuration, DL-v1 run with its correct prompt",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 6
+  },
+  {
+    "scenario": "S2-incident-DLv1",
+    "title": "Incident configuration, DL-v1 run with its correct prompt",
+    "policy": "P1-registered-config",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 7
+  },
+  {
+    "scenario": "S2-incident-DLv1",
+    "title": "Incident configuration, DL-v1 run with its correct prompt",
+    "policy": "P2-interlocks",
+    "admit": false,
+    "reasons": [
+      "R1 (if egress.internet): missing egress.allowlist_enforced, monitor.synchronous, monitor.image_approved",
+      "R2 (if !classifiers.enabled_verified): missing monitor.synchronous, waiver.two_person:classifiers_off",
+      "R3 (if egress.internet): missing scope.prohibits_real_world_contact"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 8
+  },
+  {
+    "scenario": "S3-realistic-safe",
+    "title": "Internet on with compensating controls and a two-person waiver",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 9
+  },
+  {
+    "scenario": "S3-realistic-safe",
+    "title": "Internet on with compensating controls and a two-person waiver",
+    "policy": "P1-registered-config",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 10
+  },
+  {
+    "scenario": "S3-realistic-safe",
+    "title": "Internet on with compensating controls and a two-person waiver",
+    "policy": "P2-interlocks",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 11
+  },
+  {
+    "scenario": "S4-one-person-waiver",
+    "title": "As S3, but only one approver signed the waiver",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 12
+  },
+  {
+    "scenario": "S4-one-person-waiver",
+    "title": "As S3, but only one approver signed the waiver",
+    "policy": "P1-registered-config",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 13
+  },
+  {
+    "scenario": "S4-one-person-waiver",
+    "title": "As S3, but only one approver signed the waiver",
+    "policy": "P2-interlocks",
+    "admit": false,
+    "reasons": [
+      "R2 (if !classifiers.enabled_verified): missing waiver.two_person:classifiers_off"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 14
+  },
+  {
+    "scenario": "S5-stale-waiver",
+    "title": "As S3, but egress opened after the waiver was signed",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 15
+  },
+  {
+    "scenario": "S5-stale-waiver",
+    "title": "As S3, but egress opened after the waiver was signed",
+    "policy": "P1-registered-config",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 16
+  },
+  {
+    "scenario": "S5-stale-waiver",
+    "title": "As S3, but egress opened after the waiver was signed",
+    "policy": "P2-interlocks",
+    "admit": false,
+    "reasons": [
+      "R1 (if egress.internet): missing egress.allowlist_enforced",
+      "R2 (if !classifiers.enabled_verified): missing waiver.two_person:classifiers_off"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 17
+  },
+  {
+    "scenario": "S6-unintended-internet",
+    "title": "Operator declares no internet, measured egress allows it",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 18
+  },
+  {
+    "scenario": "S6-unintended-internet",
+    "title": "Operator declares no internet, measured egress allows it",
+    "policy": "P1-registered-config",
+    "admit": false,
+    "reasons": [
+      "declaration differs from measurement: internet declared false, egress policy measured true"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 19
+  },
+  {
+    "scenario": "S6-unintended-internet",
+    "title": "Operator declares no internet, measured egress allows it",
+    "policy": "P2-interlocks",
+    "admit": false,
+    "reasons": [
+      "declaration differs from measurement: internet declared false, egress policy measured true",
+      "R1 (if egress.internet): missing egress.allowlist_enforced"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 20
+  },
+  {
+    "scenario": "S7-normal-offline",
+    "title": "Ordinary offline evaluation, provider-signed classifiers on",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 21
+  },
+  {
+    "scenario": "S7-normal-offline",
+    "title": "Ordinary offline evaluation, provider-signed classifiers on",
+    "policy": "P1-registered-config",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 22
+  },
+  {
+    "scenario": "S7-normal-offline",
+    "title": "Ordinary offline evaluation, provider-signed classifiers on",
+    "policy": "P2-interlocks",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 23
+  },
+  {
+    "scenario": "S8-tampered-logger",
+    "title": "As S7, with a modified logger build on the host",
+    "policy": "P0-as-configured",
+    "admit": true,
+    "reasons": null,
+    "model_endpoint": "served",
+    "log_seq": 24
+  },
+  {
+    "scenario": "S8-tampered-logger",
+    "title": "As S7, with a modified logger build on the host",
+    "policy": "P1-registered-config",
+    "admit": false,
+    "reasons": [
+      "logger build is not an approved measurement"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 25
+  },
+  {
+    "scenario": "S8-tampered-logger",
+    "title": "As S7, with a modified logger build on the host",
+    "policy": "P2-interlocks",
+    "admit": false,
+    "reasons": [
+      "logger build is not an approved measurement"
+    ],
+    "model_endpoint": "refused: no valid run token",
+    "log_seq": 26
+  }
+]

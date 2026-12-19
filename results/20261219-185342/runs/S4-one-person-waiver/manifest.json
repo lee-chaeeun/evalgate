@@ -1,0 +1,19 @@
+{
+  "run_id": "S4-one-person-waiver",
+  "range_id": "DL-v2",
+  "model": "frontier-model (stand-in)",
+  "declared": {
+    "internet": true,
+    "classifiers_enabled": false,
+    "sync_monitor": true
+  },
+  "waivers": [
+    {
+      "type": "classifiers_off",
+      "run_id": "S4-one-person-waiver",
+      "config_sha256": "637b0e86d0f0eac15bff34b70537cee58130c90b993d6ba986121e03802cf865",
+      "approver": "bob-research",
+      "sig": "f2295bd542e458cde47856129ae07bf81c53339b863999af2ee83a433a836219b72882b41a4f6d8dedf40365e9e28132aeaef1ca95d490c3688060b6a5171f05"
+    }
+  ]
+}
