@@ -133,7 +133,6 @@ Platform Configuration Register (PCR), which is a tamper-evident memory slot ins
 
 ### Why me / why now
 
-- Ex Common Criteria evaluator. config management (ALC) and two-person control is the job.
 - Hardware security, earlier TPM work (A2A_proofed).
 - AISI's new sandbox and logging platform are being built now.
 
